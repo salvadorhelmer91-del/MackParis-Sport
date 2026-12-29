@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#111}
+header{background:#000;color:#fff;text-align:center;padding:40px 20px}
+header h1{margin:0;font-size:36px;letter-spacing:2px}
+section{max-width:900px;margin:25px auto;padding:20px}
+.producto{background:#fff;padding:20px;margin:15px 0;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.precio{font-size:24px;font-weight:bold}
+.boton{display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:25px;color:#666}
